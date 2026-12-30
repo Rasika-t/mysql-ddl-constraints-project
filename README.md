@@ -41,7 +41,7 @@ CREATE TABLE Location (
 );
 ```
 
-![Database and Table Creation](screenshots/sql-1.png)
+![Database and Table Creation](as%201%20images/sql%201.png)
 *Figure 1.1: Creating the `employee` database and the `Departments` and `Location` tables.*
 
 ```sql
@@ -60,7 +60,7 @@ CREATE TABLE Employees (
 );
 ```
 
-![Employees Table Creation](screenshots/sql-2.png)
+![Employees Table Creation](as%201%20images/sql%202.png)
 *Figure 1.2: Defining the `Employees` table with columns for employee details and foreign key references to `Departments(department_id)` and `Location(location_id)`.*
 
 ---
@@ -90,7 +90,7 @@ RENAME COLUMN hire_date TO date_of_joining;
 DESC Employees;
 ```
 
-![Table Alteration](screenshots/sql-3.png)
+![Table Alteration](as%201%20images/sql%203%20.png)
 *Figure 1.3: Adding the `email` column, modifying `designation` to `VARCHAR(150)`, dropping the `age` column, renaming `hire_date` to `date_of_joining`, and inspecting the updated structure with `DESC Employees`.*
 
 ---
@@ -106,7 +106,7 @@ RENAME TABLE Location TO Locations;
 SHOW TABLES;
 ```
 
-![Table Renaming](screenshots/sql-4.png)
+![Table Renaming](as%201%20images/sql%204.png)
 *Figure 1.4: Renaming `Departments` to `Departments_Info` and `Location` to `Locations`. The Result Grid for `SHOW TABLES` confirms all three tables: `departments_info`, `employees`, and `locations`.*
 
 ---
@@ -124,7 +124,7 @@ DROP DATABASE employee;
 
 ### 1.5 Part 1 Action Output Log
 
-![Part 1 Action Output Log](screenshots/sql-5.webp)
+![Part 1 Action Output Log](as%201%20images/sql%205.png)
 *Figure 1.5: MySQL Workbench Action Output confirming successful execution of database/table creation, all four `ALTER TABLE` operations, `DESC Employees`, `RENAME TABLE`, `SHOW TABLES`, `TRUNCATE TABLE Employees`, `DROP TABLE Employees`, and `DROP DATABASE employee`.*
 
 ---
@@ -181,21 +181,21 @@ DESC Employees;
 
 ### 2.1 Verification of Recreated Tables
 
-![Show Tables Verification](screenshots/sql-6.png)
+![Show Tables Verification](as%201%20images/sql%206.png)
 *Figure 2.1: Running `SHOW TABLES` confirms the recreated tables in the `employee` database: `departments`, `employees`, and `locations`.*
 
 ---
 
 ### 2.2 Employees Table Structure (`DESC Employees`)
 
-![DESC Employees Verification](screenshots/sql-7.png)
+![DESC Employees Verification](as%201%20images/sql%207.png)
 *Figure 2.2: Result Grid for `DESC Employees` verifying `employee_id` as Primary Key (`PRI`), `employee_name` as `NOT NULL`, `hire_date` defaulting to `curdate()` (`DEFAULT_GENERATED`), and `department_id`/`location_id` indexed as Foreign Keys (`MUL`).*
 
 ---
 
 ### 2.3 Part 2 Action Output Log
 
-![Part 2 Action Output Log](screenshots/sql-8.png)
+![Part 2 Action Output Log](as%201%20images/sql%208.png)
 *Figure 2.3: MySQL Workbench Action Output showing green checkmarks for recreating the `employee` database, creating `Departments`, `Locations`, and `Employees` with all constraints, and executing `SHOW TABLES` and `DESC` verification queries.*
 
 ---
