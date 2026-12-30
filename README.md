@@ -200,18 +200,4 @@ DESC Employees;
 
 ---
 
-## Repository Structure
 
-```text
-├── README.md
-├── mysql_assignment_1.sql
-└── screenshots/
-    ├── sql-1.png
-    ├── sql-2.png
-    ├── sql-3.png
-    ├── sql-4.png
-    ├── sql-5.webp
-    ├── sql-6.png
-    ├── sql-7.png
-    └── sql-8.png
-```
